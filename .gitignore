@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+
+# environment variables (CRITICAL)
+.env
+.env.*
+!.env.example
+
+# build outputs
+dist/
+build/
+
+# logs
+*.log
+logs/
+
+# coverage
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# editor settings
+.vscode/
+.idea/
+
+# Firebase (since you're using it)
+.firebase/
+.firebaserc
+
+# misc
+*.local
